@@ -1,0 +1,177 @@
+/* ==============================
+   BASE DO SITE
+   ============================== */
+body {
+    margin: 0;
+    font-family: monospace;           /* fonte tipo código */
+    background-color: #1e1e1e;      /* fundo escuro */
+    color: #d4d4d4;                 /* cor padrão do texto */
+    font-size: 18px;                  /* tamanho da fonte */
+    line-height: 1.7;                 /* espaçamento entre linhas */
+    box-sizing: border-box;
+}
+
+/* ==============================
+   MENU LATERAL FIXO
+   ============================== */
+nav {
+    width: 220px;
+    height: 100vh;                   /* ocupa toda a altura da tela */
+    background-color: #2a3f5f;       
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    display: flex;                    /* flex para centralizar links verticalmente */
+    flex-direction: column;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;                 /* remove as bolinhas na lista de menu */
+    padding: 0 20px;                  /* espaço nas laterais */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;                        /* espaço entre links */
+}
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;               /* centraliza texto do link */
+}
+
+nav a:hover {
+    color: #ffeb3b;                /* muda a cor do link quando o mouse estiver em cima*/
+}
+
+/* ==============================
+   AJUSTE DO CONTEÚDO PARA MENU LATERAL
+   ============================== */
+body > section, .main-content {
+    margin-top: 20px;                 /* espaçamento superior */
+    margin-left: 240px;               /* espaço para não sobrepor o menu lateral */
+}
+
+/* ==============================
+   BLOCO GERAL DE CONTEÚDO
+   ============================== */
+.secao, section {
+    max-width: 900px;                 /* largura máxima do bloco */
+    margin: 20px auto;                /* centraliza horizontalmente */
+    padding: 25px;                    /* espaço interno */
+    background-color: #1e1e1e;        /* mantém fundo escuro */
+    border: 1px solid #4ec9b0;        /* borda verde água */
+    border-radius: 8px;
+}
+
+/* ==============================
+   TÍTULOS E TEXTO ESTILO CÓDIGO
+   ============================== */
+h2 {
+    color: #4ec9b0;                   /* verde água */
+    margin-bottom: 15px;
+    font-size: 1.9em;                 /* proporcional ao body */
+}
+
+.nome, .instituicao, .uninter, .galena {
+    font-weight: bold;
+}
+
+/* cores de destaque */
+.nome, .instituicao {
+    color: #4ec9b0;
+}
+
+.uninter, .galena, .ideologia {
+    color: #ce9178;                   /* laranja suave */
+}
+
+.hobbies {
+    color: #dcdcaa;                   /* amarelo claro */
+}
+
+.ideologia {
+    font-style: italic;
+}
+
+/* ==============================
+   LISTAS
+   ============================== */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;               /* espaço entre itens */
+    font-size: 1em;                    /* relativo ao body */
+}
+
+/* ==============================
+   LINKS
+   ============================== */
+a {
+    color: #9cdcfe;                   /* azul claro */
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #c586c0;                   /* roxo no hover */
+}
+
+/* ==============================
+   FORMULÁRIO DE CONTATO
+   ============================== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+}
+
+input, textarea {
+    padding: 8px;
+    background-color: #2a3f5f;        /* mesma cor do menu */
+    border: 1px solid #555;
+    color: #ffffff;
+    font-family: monospace;
+    font-size: 1em;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #4ec9b0;
+}
+
+/* botões na mesma linha */
+.form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 7px 15px;
+    background-color: #4ec9b0;
+    border: none;
+    color: #1e1e1e;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #3aa894;
+}
+
+/* ==============================
+   BLOCOS INTERNOS DE FORMAÇÃO
+   ============================== */
+.bloco-formacao, .bloco-cursos, .bloco-historico {
+    padding: 5px;
+    margin: 5px auto;
+    max-width: 900px;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+}
